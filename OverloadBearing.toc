@@ -1,0 +1,18 @@
+## Interface: 16001
+## Title: Overload Bearing
+## Notes: Lightning Overload counter for Elemental Shamans: flashes OVERLOAD! on every bonus bolt, splits them by Lightning Bolt and Chain Lightning, tracks streaks and dry runs, then the Overload share from the game's own damage meter. Blizzard sounds and textures only.
+## Author: Kenny
+## Version: 1.0.0
+## SavedVariables: KennyOverloadBearingDB
+## X-License: MIT
+## IconTexture: Interface\AddOns\OverloadBearing\media\icon
+## X-Category: Combat
+## X-Website: https://github.com/masterred92/OverloadBearing
+
+Libs\KennyShared\Compat.lua
+Libs\KennyShared\Core.lua
+Libs\KennyShared\Hub.lua
+Locales\enUS.lua
+Spec.lua
+Engine.lua
+Frame.lua
