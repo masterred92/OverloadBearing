@@ -59,7 +59,7 @@ function S.OnFightEnd(E) best(E, "dry", dryRun) end
 
 function S.OnProcCast(E, spellID)
   E.Gain(1, "cast")
-  E.Bump(OCL[spellID] and "ocl" or "olb")
+  E.Bump((OCL[spellID] or E.Like(spellID, 421)) and "ocl" or "olb")
   best(E, "dry", math.max(0, dryRun - 1)) -- the cast that just overloaded ends the dry run
   run = (dryRun <= 1 and run > 0) and run + 1 or 1
   dryRun = 0
@@ -75,6 +75,7 @@ function S.OnCast(E, spellID)
 end
 
 local function rate(o, c) return c > 0 and ("%d%%"):format(math.floor(o / c * 100 + 0.5)) or "-" end
+function S.CountText(_, t) return tostring(t.gained or 0) end
 function S.CountsLine(_, t)
   local c = (t.lb or 0) + (t.cl or 0)
   return ("%d %s / %d %s (%s)"):format(t.gained or 0, L["Overloads"], c, L["casts"], rate(t.gained or 0, c))
