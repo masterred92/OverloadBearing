@@ -26,11 +26,11 @@ S.proc = { casts = casts, instant = true, learnCast = "after" } -- auto-learn: a
 S.counters = { "lb", "cl", "olb", "ocl", "streak", "dry" }
 S.meter = { type = "damage", main = "over", avgOf = "gained", mainName = L["Overload"],
   groups = { { key = "over", label = L["Overload"], ids = casts, byName = false },
-             { key = "lb", label = L["Lightning Bolt"], ids = S.LB, show = true },
-             { key = "cl", label = L["Chain Lightning"], ids = S.CL, show = true } } }
-S.text = { up = L["OVERLOAD!"], spent = L["OVERLOAD!"], wasted = L["OVERLOAD!"], waiting = L["Waiting for Lightning Overload..."],
+             { key = "lb", label = L["Bolt"], ids = S.LB, show = true },
+             { key = "cl", label = L["Chain"], ids = S.CL, show = true } } }
+S.text = { up = L["OVERLOAD!"], spent = L["OVERLOAD!"], wasted = L["OVERLOAD!"], waiting = L["Waiting for Overload..."],
   gainedL = L["Overloads"], spentL = L["casts"], classOnly = L["this box only shows on a Shaman."],
-  noLine = L["No separate Overload meter line: counting procs only."] }
+  noLine = L["No Overload meter line: counting procs only."] }
 S.sounds = { bolt = 568516, thunder = 568049, water = 569133 }
 S.theme = { frame = "2F8FE8", title = "D6EEFF", accent = "BFE6FF", bg = { 0.02, 0.04, 0.08 }, sound = 568516, order = { 375, 373, 374 },
   trees = { [375] = { accent = "BFE6FF", sound = 568516 }, [373] = { accent = "3FA9FF", sound = 568049 },
