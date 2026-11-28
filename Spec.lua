@@ -22,7 +22,7 @@ S.OVER_CL = { 408479, 408481, 408482, 408484 }
 local casts = {}
 for _, id in ipairs(S.OVER_LB) do casts[#casts + 1] = id end
 for _, id in ipairs(S.OVER_CL) do casts[#casts + 1] = id end
-S.proc = { casts = casts, instant = true }
+S.proc = { casts = casts, instant = true, learnCast = "after" } -- auto-learn: a same-name cast right after your bolt
 S.counters = { "lb", "cl", "olb", "ocl", "streak", "dry" }
 S.meter = { type = "damage", main = "over", avgOf = "gained", mainName = L["Overload"],
   groups = { { key = "over", label = L["Overload"], ids = casts, byName = false },
