@@ -9,6 +9,7 @@
 ## X-Category: Combat
 ## X-Website: https://github.com/masterred92/OverloadBearing
 ## X-Curse-Project-ID: 1837932
+## X-Wago-ID: QNl4QONe
 
 Libs\KennyShared\Compat.lua
 Libs\KennyShared\Core.lua
