@@ -55,7 +55,7 @@ local function best(E, key, v)
 end
 
 function S.OnFightStart() run, dryRun = 0, 0 end
-function S.OnFightEnd(E) best(E, "dry", dryRun) end
+function S.OnFightClosing(E) best(E, "dry", dryRun) end
 
 function S.OnProcCast(E, spellID)
   E.Gain(1, "cast")
