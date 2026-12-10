@@ -31,7 +31,7 @@ Nothing is guessed: damage and healing come from Blizzard's own meter after the 
 ### Slash commands
 - `/olb` (or `/overload`): help
 - `/olb test`: 10-second preview of the proc look
-- `/olb lock` / `unlock`, `resetpos`, `scale 0.5-2`, `size <w> <h>`, `show` / `hide`
+- `/olb lock` / `unlock`, `resetpos`, `scale 0.5-2`, `size [w] [h]`, `show` / `hide`
 - `/olb sound every|spend|record|off`, `/olb soundfile theme|<name>`
 - `/olb fade`, `compact`, `clickthrough`, `menu` (right-click the box for the same menu)
 - `/olb meter`: what the damage meter shows for your last fight
